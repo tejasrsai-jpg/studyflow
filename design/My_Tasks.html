@@ -1,0 +1,523 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tasks — StudyFlow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="648ef5615d65c25c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1F7A4C',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#134E30',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#6B3F00',
+        'light-primary': '#55448E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDE4FF',
+        'light-on-primary-container': '#2F2063',
+        'light-secondary': '#625A79',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E8E2F2',
+        'light-on-secondary-container': '#332C49',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#690005',
+        'light-background': '#FAF8F5',
+        'light-on-background': '#1C1B20',
+        'light-surface': '#FAF8F5',
+        'light-surface-dim': '#EAE6DF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F2EC',
+        'light-surface-container': '#EFECE5',
+        'light-surface-container-high': '#E8E4DC',
+        'light-surface-container-highest': '#E1DDD4',
+        'light-on-surface': '#1C1B20',
+        'light-surface-variant': '#E8E4DC',
+        'light-on-surface-variant': '#524F58',
+        'light-outline': '#797581',
+        'light-outline-variant': '#DDD8CF',
+        'light-inverse-surface': '#312F35',
+        'light-inverse-on-surface': '#FAF8F5',
+        'light-inverse-primary': '#CDBDFF',
+        'dark-primary': '#CDBDFF',
+        'dark-on-primary': '#35226C',
+        'dark-primary-container': '#4C3A84',
+        'dark-on-primary-container': '#EDE4FF',
+        'dark-secondary': '#CCC1E6',
+        'dark-on-secondary': '#332C49',
+        'dark-secondary-container': '#4A4260',
+        'dark-on-secondary-container': '#E8DDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161519',
+        'dark-on-background': '#ECEAEF',
+        'dark-surface': '#161519',
+        'dark-surface-dim': '#121114',
+        'dark-surface-bright': '#3A383E',
+        'dark-surface-container-lowest': '#100F13',
+        'dark-surface-container-low': '#1D1C21',
+        'dark-surface-container': '#242229',
+        'dark-surface-container-high': '#2E2C34',
+        'dark-surface-container-highest': '#38363F',
+        'dark-on-surface': '#ECEAEF',
+        'dark-surface-variant': '#38363F',
+        'dark-on-surface-variant': '#C7C3CE',
+        'dark-outline': '#938F9B',
+        'dark-outline-variant': '#3D3A45',
+        'dark-inverse-surface': '#ECEAEF',
+        'dark-inverse-on-surface': '#1C1B20',
+        'dark-inverse-primary': '#55448E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Reddit+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Mobile Header -->
+    <header class="lg:hidden flex items-center justify-between px-gutter-md py-3 bg-light-surface-container-low border-b border-light-outline-variant sticky top-0 z-20">
+      <div class="flex items-center gap-gutter-sm">
+        <button id="mobileMenuBtn" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-2">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="#55448E"></rect>
+            <path d="M8 9.5C8 8.67157 8.67157 8 9.5 8H13V20H9.5C8.67157 20 8 19.3284 8 18.5V9.5Z" fill="#EDE4FF"></path>
+            <path d="M15 8H18.5C19.3284 8 20 8.67157 20 9.5V18.5C20 19.3284 19.3284 20 18.5 20H15V8Z" fill="#CDBDFF"></path>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">StudyFlow</span>
+        </a>
+      </div>
+      <button type="button" onclick="openTaskModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-primary text-light-on-primary">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">New Task</span>
+      </button>
+    </header>
+
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 bg-light-surface-container-low border-r border-light-outline-variant min-h-screen p-gutter-lg justify-between">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-2">
+          <svg width="32" height="32" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="#55448E"></rect>
+            <path d="M8 9.5C8 8.67157 8.67157 8 9.5 8H13V20H9.5C8.67157 20 8 19.3284 8 18.5V9.5Z" fill="#EDE4FF"></path>
+            <path d="M15 8H18.5C19.3284 8 20 8.67157 20 9.5V18.5C20 19.3284 19.3284 20 18.5 20H15V8Z" fill="#CDBDFF"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">StudyFlow</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Study Planner</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex flex-col gap-1">
+          <a href="../dashboard/Dashboard.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+            </span>
+          </a>
+          <a href="MyTasks.html" aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">checklist</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">My Tasks</span>
+            </span>
+            <span class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-light-surface-container-lowest text-light-on-primary-container tabular-nums">
+              <span id="sidebarCountBadge" data-design-text-token="label-sm" class="font-label text-label-sm">8</span>
+            </span>
+          </a>
+          <a href="../study-schedule/StudySchedule.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Study Schedule</span>
+            </span>
+          </a>
+          <a href="../completed-tasks/CompletedTasks.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">task_alt</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Completed Tasks</span>
+            </span>
+            <span class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">6</span>
+            </span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Settings</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">ML</span>
+        </div>
+        <div class="min-w-0">
+          <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface truncate">Maya Lin</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant truncate">Computer Science · Fall</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 min-w-0">
+      <div class="max-w-[1360px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-page-margin py-gutter-lg lg:py-gutter-xl flex flex-col gap-gutter-lg">
+        <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">My Tasks</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Organize assignments, readings, and exam prep across your courses.</p>
+          </div>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openTaskModal()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Add New Task</span>
+          </button>
+        </header>
+
+        <!-- Filter & Search Bar -->
+        <section class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+          <div role="tablist" aria-label="Filter tasks by status" class="flex flex-wrap items-center gap-1.5">
+            <button type="button" data-filter="All" onclick="setFilter(&#39;All&#39;)" class="filter-btn px-3 py-1.5 rounded bg-light-primary-container text-light-on-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">All</span>
+            </button>
+            <button type="button" data-filter="Pending" onclick="setFilter(&#39;Pending&#39;)" class="filter-btn px-3 py-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Pending</span>
+            </button>
+            <button type="button" data-filter="In Progress" onclick="setFilter(&#39;In Progress&#39;)" class="filter-btn px-3 py-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">In Progress</span>
+            </button>
+            <button type="button" data-filter="Completed" onclick="setFilter(&#39;Completed&#39;)" class="filter-btn px-3 py-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Completed</span>
+            </button>
+          </div>
+
+          <div class="relative w-full md:w-72">
+            <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="searchInput" type="search" oninput="renderTasks()" placeholder="Search tasks or subjects..." aria-label="Search tasks or subjects" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-9 pr-3 py-2 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+          </div>
+        </section>
+
+        <!-- Task Cards Grid -->
+        <section id="taskGrid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Populated by JS -->
+        </section>
+
+        <!-- Elegant Empty State -->
+        <section id="emptyState" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl text-center flex-col items-center justify-center gap-gutter-sm">
+          <span class="w-12 h-12 rounded-full bg-light-primary-container text-light-on-primary-container inline-flex items-center justify-center mb-1">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">inbox</span>
+          </span>
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">No study tasks found</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">No tasks match your current filter or search query. Try switching to All or add a new study task.</p>
+          <button type="button" onclick="resetFilters()" class="mt-2 px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Show All Tasks</span>
+          </button>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobileNavDialog" class="m-0 h-full max-h-none w-72 bg-light-surface-container-low border-r border-light-outline-variant p-gutter-lg backdrop:bg-light-on-surface/40">
+    <header class="flex items-center justify-between mb-gutter-lg">
+      <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">StudyFlow</span>
+      <button type="button" onclick="document.getElementById(&#39;mobileNavDialog&#39;).close()" aria-label="Close navigation" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-1">
+      <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span></a>
+      <a href="MyTasks.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">checklist</span><span data-design-text-token="label-lg" class="font-label text-label-lg">My Tasks</span></a>
+      <a href="../study-schedule/StudySchedule.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Study Schedule</span></a>
+      <a href="../completed-tasks/CompletedTasks.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">task_alt</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Completed Tasks</span></a>
+      <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Settings</span></a>
+    </nav>
+  </dialog>
+
+  <!-- Create / Edit Task Modal -->
+  <dialog id="taskModal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="taskModalTitle" class="w-full max-w-lg rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-0 text-light-on-surface shadow-xl backdrop:bg-light-on-surface/40">
+    <form id="taskForm" onsubmit="saveTask(event)">
+      <input type="hidden" id="editTaskId" value>
+      <header class="flex items-start justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+        <div>
+          <h2 id="taskModalTitle" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Add New Task</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Set task details, due date, priority, and workflow status.</p>
+        </div>
+        <button type="button" onclick="closeTaskModal()" aria-label="Close dialog" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Task Title</span>
+          <input id="fieldTitle" type="text" required placeholder="e.g. Complete Linear Algebra Problem Set 4" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+        </label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Subject</span>
+            <input id="fieldSubject" type="text" required placeholder="e.g. MATH 240" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Due Date</span>
+            <input id="fieldDue" type="date" required value="2026-12-04" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+          </label>
+        </div>
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Description</span>
+          <textarea id="fieldDesc" rows="2" placeholder="Chapters, exercises, or study goals..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none"></textarea>
+        </label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Priority</span>
+            <select id="fieldPriority" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+              <option value="High">High</option>
+              <option value="Medium" selected>Medium</option>
+              <option value="Low">Low</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Status</span>
+            <select id="fieldStatus" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+              <option value="Pending">Pending</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Completed">Completed</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <footer class="flex items-center justify-end gap-gutter-sm px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low">
+        <button type="button" onclick="closeTaskModal()" class="px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Cancel</span>
+        </button>
+        <button type="submit" class="px-gutter-md py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-on-primary-container">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Save Task</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => document.getElementById('mobileNavDialog').showModal());
+    }
+
+    let currentFilter = 'All';
+    let tasks = [
+      { id: 1, title: "Implement Dijkstra's shortest path lab", subject: 'CS 320 · Algorithms', desc: 'Complete priority-queue implementation and run benchmark tests.', dueDate: '2026-12-04', priority: 'High', status: 'In Progress' },
+      { id: 2, title: 'Problem Set 4: Eigenvalues & diagonalization', subject: 'MATH 240 · Linear Algebra', desc: 'Solve exercises 1–8 and verify orthogonal matrix proofs.', dueDate: '2026-12-04', priority: 'High', status: 'Pending' },
+      { id: 3, title: 'Review titration lab safety & procedure', subject: 'CHEM 202 · Organic Chemistry', desc: 'Read pre-lab handout and prepare reagent calculation table.', dueDate: '2026-12-04', priority: 'Medium', status: 'Completed' },
+      { id: 4, title: 'Annotate primary sources on 1920s economics', subject: 'HIST 215 · Modern History', desc: 'Highlight key policy arguments in the three assigned excerpts.', dueDate: '2026-12-05', priority: 'Low', status: 'Pending' },
+      { id: 5, title: 'Read Chapter 7: Working memory models', subject: 'PSYC 101 · Cognitive Psych', desc: 'Summarize Baddeley model diagram for Monday discussion.', dueDate: '2026-12-06', priority: 'Medium', status: 'In Progress' },
+      { id: 6, title: 'Review lecture 12 dynamic programming slides', subject: 'CS 320 · Algorithms', desc: 'Rework knapsack and edit distance recurrence relations.', dueDate: '2026-12-03', priority: 'Medium', status: 'Completed' }
+    ];
+
+    function setFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        const active = btn.dataset.filter === filter;
+        btn.className = active
+          ? 'filter-btn px-3 py-1.5 rounded bg-light-primary-container text-light-on-primary-container transition-colors duration-state-change'
+          : 'filter-btn px-3 py-1.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change';
+      });
+      renderTasks();
+    }
+
+    function resetFilters() {
+      document.getElementById('searchInput').value = '';
+      setFilter('All');
+    }
+
+    function badgeForPriority(p) {
+      if (p === 'High') return '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">High</span></span>';
+      if (p === 'Medium') return '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Medium</span></span>';
+      return '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Low</span></span>';
+    }
+
+    function badgeForStatus(s) {
+      if (s === 'Completed') return '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Completed</span></span>';
+      if (s === 'In Progress') return '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">In Progress</span></span>';
+      return '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm">Pending</span></span>';
+    }
+
+    function renderTasks() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const filtered = tasks.filter(t => {
+        const matchStatus = currentFilter === 'All' || t.status === currentFilter;
+        const matchQuery = !q || t.title.toLowerCase().includes(q) || t.subject.toLowerCase().includes(q);
+        return matchStatus && matchQuery;
+      });
+
+      const grid = document.getElementById('taskGrid');
+      const empty = document.getElementById('emptyState');
+
+      if (filtered.length === 0) {
+        grid.classList.add('hidden');
+        empty.classList.remove('hidden');
+        empty.classList.add('flex');
+      } else {
+        grid.classList.remove('hidden');
+        empty.classList.add('hidden');
+        empty.classList.remove('flex');
+        grid.innerHTML = filtered.map(task => `
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-light-outline transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">${task.subject}</span>
+                <div class="flex items-center gap-1.5">
+                  ${badgeForPriority(task.priority)}
+                  ${badgeForStatus(task.status)}
+                </div>
+              </div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">${task.title}</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${task.desc}</p>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Due ${task.dueDate}</span>
+              <div class="flex items-center gap-1">
+                <button type="button" onclick="editTask(${task.id})" class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Edit</span>
+                </button>
+                <button type="button" onclick="deleteTask(${task.id})" class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-light-error hover:bg-light-error-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Delete</span>
+                </button>
+              </div>
+            </footer>
+          </article>
+        `).join('');
+      }
+
+      document.getElementById('sidebarCountBadge').textContent = tasks.filter(t => t.status !== 'Completed').length;
+    }
+
+    function openTaskModal() {
+      document.getElementById('editTaskId').value = '';
+      document.getElementById('taskModalTitle').textContent = 'Add New Task';
+      document.getElementById('taskForm').reset();
+      document.getElementById('fieldDue').value = '2026-12-04';
+      document.getElementById('taskModal').showModal();
+    }
+
+    function editTask(id) {
+      const t = tasks.find(item => item.id === id);
+      if (!t) return;
+      document.getElementById('editTaskId').value = t.id;
+      document.getElementById('taskModalTitle').textContent = 'Edit Task';
+      document.getElementById('fieldTitle').value = t.title;
+      document.getElementById('fieldSubject').value = t.subject;
+      document.getElementById('fieldDesc').value = t.desc;
+      document.getElementById('fieldDue').value = t.dueDate;
+      document.getElementById('fieldPriority').value = t.priority;
+      document.getElementById('fieldStatus').value = t.status;
+      document.getElementById('taskModal').showModal();
+    }
+
+    function deleteTask(id) {
+      tasks = tasks.filter(t => t.id !== id);
+      renderTasks();
+    }
+
+    function closeTaskModal() {
+      document.getElementById('taskModal').close();
+    }
+
+    function saveTask(e) {
+      e.preventDefault();
+      const editId = document.getElementById('editTaskId').value;
+      const payload = {
+        title: document.getElementById('fieldTitle').value.trim(),
+        subject: document.getElementById('fieldSubject').value.trim(),
+        desc: document.getElementById('fieldDesc').value.trim() || 'No additional notes.',
+        dueDate: document.getElementById('fieldDue').value,
+        priority: document.getElementById('fieldPriority').value,
+        status: document.getElementById('fieldStatus').value
+      };
+      if (editId) {
+        tasks = tasks.map(t => t.id === Number(editId) ? { ...t, ...payload } : t);
+      } else {
+        tasks.unshift({ id: Date.now(), ...payload });
+      }
+      closeTaskModal();
+      renderTasks();
+    }
+
+    renderTasks();
+  </script>
+
+
+</body></html>

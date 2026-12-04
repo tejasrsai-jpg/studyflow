@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Completed Tasks — StudyFlow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="648ef5615d65c25c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1F7A4C',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#134E30',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#6B3F00',
+        'light-primary': '#55448E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDE4FF',
+        'light-on-primary-container': '#2F2063',
+        'light-secondary': '#625A79',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E8E2F2',
+        'light-on-secondary-container': '#332C49',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#690005',
+        'light-background': '#FAF8F5',
+        'light-on-background': '#1C1B20',
+        'light-surface': '#FAF8F5',
+        'light-surface-dim': '#EAE6DF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F2EC',
+        'light-surface-container': '#EFECE5',
+        'light-surface-container-high': '#E8E4DC',
+        'light-surface-container-highest': '#E1DDD4',
+        'light-on-surface': '#1C1B20',
+        'light-surface-variant': '#E8E4DC',
+        'light-on-surface-variant': '#524F58',
+        'light-outline': '#797581',
+        'light-outline-variant': '#DDD8CF',
+        'light-inverse-surface': '#312F35',
+        'light-inverse-on-surface': '#FAF8F5',
+        'light-inverse-primary': '#CDBDFF',
+        'dark-primary': '#CDBDFF',
+        'dark-on-primary': '#35226C',
+        'dark-primary-container': '#4C3A84',
+        'dark-on-primary-container': '#EDE4FF',
+        'dark-secondary': '#CCC1E6',
+        'dark-on-secondary': '#332C49',
+        'dark-secondary-container': '#4A4260',
+        'dark-on-secondary-container': '#E8DDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161519',
+        'dark-on-background': '#ECEAEF',
+        'dark-surface': '#161519',
+        'dark-surface-dim': '#121114',
+        'dark-surface-bright': '#3A383E',
+        'dark-surface-container-lowest': '#100F13',
+        'dark-surface-container-low': '#1D1C21',
+        'dark-surface-container': '#242229',
+        'dark-surface-container-high': '#2E2C34',
+        'dark-surface-container-highest': '#38363F',
+        'dark-on-surface': '#ECEAEF',
+        'dark-surface-variant': '#38363F',
+        'dark-on-surface-variant': '#C7C3CE',
+        'dark-outline': '#938F9B',
+        'dark-outline-variant': '#3D3A45',
+        'dark-inverse-surface': '#ECEAEF',
+        'dark-inverse-on-surface': '#1C1B20',
+        'dark-inverse-primary': '#55448E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Reddit+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Mobile Header -->
+    <header class="lg:hidden flex items-center justify-between px-gutter-md py-3 bg-light-surface-container-low border-b border-light-outline-variant sticky top-0 z-20">
+      <div class="flex items-center gap-gutter-sm">
+        <button id="mobileMenuBtn" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-2">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="#55448E"></rect>
+            <path d="M8 9.5C8 8.67157 8.67157 8 9.5 8H13V20H9.5C8.67157 20 8 19.3284 8 18.5V9.5Z" fill="#EDE4FF"></path>
+            <path d="M15 8H18.5C19.3284 8 20 8.67157 20 9.5V18.5C20 19.3284 19.3284 20 18.5 20H15V8Z" fill="#CDBDFF"></path>
+          </svg>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">StudyFlow</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 bg-light-surface-container-low border-r border-light-outline-variant min-h-screen p-gutter-lg justify-between">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-2">
+          <svg width="32" height="32" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="8" fill="#55448E"></rect>
+            <path d="M8 9.5C8 8.67157 8.67157 8 9.5 8H13V20H9.5C8.67157 20 8 19.3284 8 18.5V9.5Z" fill="#EDE4FF"></path>
+            <path d="M15 8H18.5C19.3284 8 20 8.67157 20 9.5V18.5C20 19.3284 19.3284 20 18.5 20H15V8Z" fill="#CDBDFF"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">StudyFlow</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Study Planner</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex flex-col gap-1">
+          <a href="../dashboard/Dashboard.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+            </span>
+          </a>
+          <a href="../my-tasks/MyTasks.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">checklist</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">My Tasks</span>
+            </span>
+            <span class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">8</span>
+            </span>
+          </a>
+          <a href="../study-schedule/StudySchedule.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Study Schedule</span>
+            </span>
+          </a>
+          <a href="CompletedTasks.html" aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">task_alt</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Completed Tasks</span>
+            </span>
+            <span class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-light-surface-container-lowest text-light-on-primary-container tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">6</span>
+            </span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center justify-between px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Settings</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">ML</span>
+        </div>
+        <div class="min-w-0">
+          <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface truncate">Maya Lin</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant truncate">Computer Science · Fall</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 min-w-0">
+      <div class="max-w-[1360px] mx-auto px-gutter-md sm:px-gutter-lg lg:px-page-margin py-gutter-lg lg:py-gutter-xl flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Completed Tasks</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">6 tasks finished this week · 43% of your weekly study plan</p>
+        </header>
+
+        <!-- Summary Progress Card -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Weekly Completion Summary</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">6 / 14 tasks (43%)</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden" role="progressbar" aria-valuenow="43" aria-valuemin="0" aria-valuemax="100">
+            <div class="h-full rounded-full bg-light-primary" style="width: 43%;"></div>
+          </div>
+        </section>
+
+        <!-- Completed Task List -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <ul class="divide-y divide-light-outline-variant">
+            <li class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-start gap-3 min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-success mt-0.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <div class="min-w-0">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">CHEM 202 · Organic Chemistry</span>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Review titration lab safety &amp; procedure</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-md shrink-0">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Completed</span></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums hidden sm:inline">Dec 4</span>
+              </div>
+            </li>
+            <li class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-start gap-3 min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-success mt-0.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <div class="min-w-0">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">CS 320 · Algorithms</span>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Review lecture 12 dynamic programming slides</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-md shrink-0">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Completed</span></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums hidden sm:inline">Dec 3</span>
+              </div>
+            </li>
+            <li class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-start gap-3 min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-success mt-0.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <div class="min-w-0">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">PSYC 101 · Cognitive Psych</span>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Flashcard Deck 6: Sensory memory &amp; attention</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-md shrink-0">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Completed</span></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums hidden sm:inline">Dec 2</span>
+              </div>
+            </li>
+            <li class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-start gap-3 min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-success mt-0.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <div class="min-w-0">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">HIST 215 · Modern History</span>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Draft comparative essay outline &amp; thesis</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-md shrink-0">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Completed</span></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums hidden sm:inline">Dec 2</span>
+              </div>
+            </li>
+            <li class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-start gap-3 min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-success mt-0.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <div class="min-w-0">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">MATH 240 · Linear Algebra</span>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Summarize vector spaces &amp; basis theorems</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-md shrink-0">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Completed</span></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums hidden sm:inline">Nov 30</span>
+              </div>
+            </li>
+            <li class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex items-start gap-3 min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-success mt-0.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <div class="min-w-0">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">CS 320 · Algorithms</span>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Graph traversal BFS &amp; DFS practice set</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-md shrink-0">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container"><span data-design-text-token="label-sm" class="font-label text-label-sm">Completed</span></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums hidden sm:inline">Nov 30</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobileNavDialog" class="m-0 h-full max-h-none w-72 bg-light-surface-container-low border-r border-light-outline-variant p-gutter-lg backdrop:bg-light-on-surface/40">
+    <header class="flex items-center justify-between mb-gutter-lg">
+      <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">StudyFlow</span>
+      <button type="button" onclick="document.getElementById(&#39;mobileNavDialog&#39;).close()" aria-label="Close navigation" class="w-8 h-8 rounded inline-flex items-center justify-center text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-1">
+      <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span></a>
+      <a href="../my-tasks/MyTasks.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">checklist</span><span data-design-text-token="label-lg" class="font-label text-label-lg">My Tasks</span></a>
+      <a href="../study-schedule/StudySchedule.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Study Schedule</span></a>
+      <a href="CompletedTasks.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">task_alt</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Completed Tasks</span></a>
+      <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span><span data-design-text-token="label-lg" class="font-label text-label-lg">Settings</span></a>
+    </nav>
+  </dialog>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => document.getElementById('mobileNavDialog').showModal());
+    }
+  </script>
+
+
+</body></html>
