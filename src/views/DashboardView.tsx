@@ -11,6 +11,7 @@ import {
   TrendingUp,
 } from 'lucide-react';
 import { PriorityBadge } from '../components/Badges';
+import { GitActivityPanel } from '../components/GitActivityPanel';
 import { useStudyFlow } from '../context/StudyFlowContext';
 import {
   formatLongDate,
@@ -584,6 +585,9 @@ export function DashboardView() {
           )}
         </section>
       </div>
+
+      {/* Git Version Control Activity Panel */}
+      <GitActivityPanel />
     </div>
   );
 }
